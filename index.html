@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Luna &amp; Luck 灵语阁 — Crystal Energy Reading &amp; Bracelets</title>
+<meta name="description" content="Take a professional three-stage energy reading — birth chart, energy diagnosis and tarot — then meet the crystal bracelet matched to your intention.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0d0a1a;--bg2:#171130;--card:#1e1740;--card2:#251c4e;--line:#3a2f6e;--gold:#e8c476;--gold2:#c9a24d;--text:#f3efff;--muted:#b9b0dd;--accent:#8b6ff0;--ok:#5fd68a;--bad:#ff7a7a;--radius:18px}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(1200px 600px at 50% -10%,#2c1e63 0%,var(--bg) 55%);color:var(--text);min-height:100vh;line-height:1.55;overflow-x:hidden}
+a{color:var(--gold)}
+button{font:inherit;cursor:pointer}
+input,select,textarea{font:inherit;color:var(--text);background:#120d28;border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;outline:none}
+input:focus,select:focus{border-color:var(--gold)}
+label{font-size:.85rem;color:var(--muted);display:block;margin:14px 0 6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 90px}
+header{position:sticky;top:0;z-index:50;background:rgba(13,10,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--text);background:none;border:0;text-align:left}
+.logo span{color:var(--gold)}
+.hnav{margin-left:auto;display:flex;gap:8px;align-items:center}
+.hbtn{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:8px 14px;font-size:.9rem;white-space:nowrap}
+.logo{white-space:nowrap}
+.hbtn:hover{border-color:var(--gold)}
+.cartbtn{position:relative}
+.cartcount{position:absolute;top:-7px;right:-5px;background:var(--gold);color:#241a05;font-size:.7rem;font-weight:800;border-radius:999px;min-width:20px;height:20px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.hero{text-align:center;padding:52px 8px 30px}
+.hero .moon{font-size:2.6rem;color:var(--gold);line-height:1}
+.hero h1{font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.15;margin:14px 0 12px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{color:var(--muted);max-width:640px;margin:0 auto 24px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#241a05;font-weight:800;border:0;border-radius:999px;padding:14px 28px;font-size:1rem;box-shadow:0 8px 24px rgba(232,196,118,.25)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none;font-weight:600}
+.btn.small{padding:10px 18px;font-size:.92rem}
+.btn.block{width:100%;text-align:center}
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:30px auto 0}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 12px;text-align:center}
+.stage .n{color:var(--gold);font-size:1.3rem}
+.stage h3{font-size:.95rem;margin:6px 0 4px}
+.stage p{font-size:.8rem;color:var(--muted)}
+h2.sec{font-size:1.5rem;margin:44px 0 6px;text-align:center}
+p.sub{color:var(--muted);text-align:center;margin-bottom:20px;font-size:.95rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0 22px}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:8px 16px;font-size:.9rem}
+.chip.on{background:var(--gold);color:#241a05;border-color:var(--gold);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.visual{height:170px;display:flex;align-items:center;justify-content:center;position:relative}
+.visual .glyph{font-size:4.2rem;color:rgba(255,255,255,.92);text-shadow:0 6px 30px rgba(0,0,0,.45);line-height:1}
+.visual .beads{position:absolute;width:118px;height:118px;border-radius:50%;border:14px dotted rgba(255,255,255,.55)}
+.matchbadge{position:absolute;top:10px;left:10px;background:rgba(13,10,26,.78);color:var(--gold);border:1px solid var(--gold2);font-size:.78rem;font-weight:700;border-radius:999px;padding:4px 10px}
+.cardbody{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cardbody h3{font-size:1.02rem;line-height:1.35}
+.stone{color:var(--gold);font-size:.85rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.72rem;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:2px 9px}
+.price{margin-top:auto;font-size:1.15rem;font-weight:800}
+.price s{color:var(--muted);font-weight:400;font-size:.92rem;margin-left:8px}
+.cardbtns{display:flex;gap:8px}
+.cardbtns .btn{flex:1;padding:11px 8px;font-size:.9rem}
+.panel{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:22px auto;max-width:760px}
+.panel h2{font-size:1.35rem;margin-bottom:6px}
+.panel .hint{color:var(--muted);font-size:.92rem}
+.segbar{display:flex;gap:6px;margin:18px 0 8px}
+.segbar i{flex:1;height:6px;border-radius:99px;background:#2c2260}
+.segbar i.on{background:linear-gradient(90deg,var(--accent),var(--gold))}
+.seglabels{display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted);margin-bottom:8px}
+.qbar{height:6px;background:#2c2260;border-radius:99px;overflow:hidden;margin:10px 0 18px}
+.qbar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));transition:width .35s}
+.preview{margin-top:18px;background:#120d28;border:1px dashed var(--gold2);border-radius:14px;padding:16px;display:none}
+.preview.show{display:block}
+.preview .row{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:6px}
+.preview b{color:var(--gold)}
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.opt{text-align:left;background:#171130;border:1px solid var(--line);color:var(--text);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;width:100%}
+.opt:hover{border-color:var(--gold)}
+.opt .letter{flex:0 0 28px;height:28px;border-radius:50%;border:1px solid var(--gold2);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+.opt.sel{border-color:var(--gold);background:#241a4d}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:16px}
+.scale button{background:#171130;border:1px solid var(--line);color:var(--text);border-radius:14px;padding:16px 4px;font-size:1.15rem;font-weight:800}
+.scale button small{display:block;font-size:.65rem;color:var(--muted);font-weight:400;margin-top:4px;line-height:1.3}
+.scale button:hover{border-color:var(--gold)}
+.scale button.sel{border-color:var(--gold);background:#241a4d;color:var(--gold)}
+.navrow{display:flex;gap:10px;margin-top:22px}
+.navrow .spacer{flex:1}
+.tarotgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.tcard{aspect-ratio:2/3.1;border-radius:14px;border:1px solid var(--gold2);background:radial-gradient(circle at 50% 32%,#3a2a7d,#171130 70%);color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:2rem;transition:transform .2s;padding:8px;text-align:center}
+.tcard small{font-size:.68rem;color:var(--muted);letter-spacing:.12em}
+.tcard:hover{transform:translateY(-4px)}
+.tcard.picked{outline:3px solid var(--gold);background:radial-gradient(circle at 50% 32%,#5a3fae,#241a4d 75%)}
+.tcard .pos{font-size:.75rem;background:var(--gold);color:#241a05;font-weight:800;border-radius:999px;padding:2px 10px;letter-spacing:0}
+.slots{display:flex;gap:10px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+.slot{border:1px dashed var(--line);border-radius:12px;padding:8px 14px;font-size:.85rem;color:var(--muted)}
+.slot.full{border-color:var(--gold);color:var(--gold)}
+.overlay{position:fixed;inset:0;background:rgba(9,6,22,.94);z-index:100;display:none;align-items:center;justify-content:center;text-align:center;padding:24px}
+.overlay.show{display:flex}
+.orb{width:110px;height:110px;margin:0 auto 22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3d6,var(--gold) 35%,#7a5bd6 75%,#241a4d);animation:pulse 1.6s ease-in-out infinite;box-shadow:0 0 70px rgba(232,196,118,.5)}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.overlay h2{margin-bottom:8px}
+.overlay p{color:var(--muted)}
+.reporthead{text-align:center;padding:8px 0 4px}
+.reportno{color:var(--muted);font-size:.82rem;letter-spacing:.08em}
+.archetype{font-size:clamp(1.6rem,5vw,2.3rem);font-weight:900;color:var(--gold);margin:8px 0 4px;line-height:1.2}
+.affirm{font-style:italic;color:var(--muted);max-width:560px;margin:8px auto}
+.dimrow{display:grid;grid-template-columns:96px 1fr 46px;gap:10px;align-items:center;margin:10px 0;font-size:.9rem}
+.dimbar{height:10px;background:#2c2260;border-radius:99px;overflow:hidden}
+.dimbar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:99px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:14px}
+.kv div{background:#120d28;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.kv small{color:var(--muted);display:block;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+.kv b{color:var(--gold);font-size:1.02rem}
+.reading{margin-top:14px;display:flex;flex-direction:column;gap:12px}
+.reading article{background:#120d28;border:1px solid var(--line);border-radius:14px;padding:16px}
+.reading h4{color:var(--gold);margin-bottom:4px}
+.reading p{color:var(--muted);font-size:.94rem}
+.bigindex{text-align:center;margin:16px 0}
+.bigindex .num{font-size:3rem;font-weight:900;color:var(--gold);line-height:1}
+textarea.summary{min-height:110px;resize:vertical;font-size:.9rem}
+.detail{display:grid;grid-template-columns:1fr;gap:20px;max-width:900px;margin:26px auto}
+@media(min-width:760px){.detail{grid-template-columns:1fr 1fr}}
+.detail .visual{height:320px;border-radius:var(--radius);border:1px solid var(--line)}
+.detail .visual .glyph{font-size:7rem}
+.detail .visual .beads{width:210px;height:210px;border-width:22px}
+.qty{display:inline-flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.qty button{background:none;border:0;color:var(--gold);font-size:1.2rem;font-weight:800}
+.cartline{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.thumb{flex:0 0 64px;height:64px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:#fff}
+.cartline .grow{flex:1;min-width:0}
+.remove{background:none;border:0;color:var(--bad);font-size:.85rem}
+.totals{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:16px}
+.totals .row{display:flex;justify-content:space-between;padding:5px 0;color:var(--muted)}
+.totals .row.grand{color:var(--text);font-weight:900;font-size:1.15rem;border-top:1px solid var(--line);margin-top:8px;padding-top:12px}
+.free{color:var(--ok);font-weight:700}
+.testbanner{background:#2a2110;border:1px solid var(--gold2);color:#f5dfae;border-radius:14px;padding:14px 16px;font-size:.92rem;margin:16px 0}
+.err{color:var(--bad);font-size:.88rem;margin-top:10px;display:none}
+.err.show{display:block}
+.shipopts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.shipopt{border:1px solid var(--line);background:#171130;border-radius:14px;padding:14px;text-align:left;color:var(--text)}
+.shipopt.sel{border-color:var(--gold);background:#241a4d}
+.shipopt small{color:var(--muted);display:block}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.formgrid .full{grid-column:1/-1}
+@media(max-width:560px){.formgrid{grid-template-columns:1fr}.stages{grid-template-columns:1fr}.dimrow{grid-template-columns:78px 1fr 42px}.hbtn{padding:6px 9px;font-size:.8rem}.logo{font-size:.92rem}.hbar{gap:6px;padding:10px 10px}.hnav{gap:5px}.logozh{display:none}}
+@media(max-width:400px){#navShop{display:none}}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(80px);background:var(--gold);color:#241a05;font-weight:700;border-radius:999px;padding:12px 22px;z-index:120;transition:transform .3s;max-width:92vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;padding:28px 16px 40px}
+.empty{text-align:center;color:var(--muted);padding:50px 0}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="hbar">
+<button class="logo" onclick="go('home')">☾ Luna <span>&amp; Luck</span><span class="logozh"> 灵语阁</span></button>
+<nav class="hnav">
+<button class="hbtn" id="navQuiz" onclick="startQuiz()"></button>
+<button class="hbtn" id="navShop" onclick="go('home');setTimeout(()=>document.getElementById('shop').scrollIntoView(),50)"></button>
+<button class="hbtn" id="langBtn" onclick="toggleLang()"></button>
+<button class="hbtn cartbtn" id="navCart" onclick="go('cart')"></button>
+</nav></div></header>
+<main class="wrap" id="app"></main>
+<footer id="foot"></footer>
+<div class="overlay" id="overlay"><div><div class="orb"></div><h2 id="ovTitle"></h2><p id="ovStep"></p></div></div>
+<div class="toast" id="toast"></div>
+<script>
+"use strict";
+/* ============ Data (verbatim from Space catalogue) ============ */
+const PRODUCTS=[
+{"id":1,"nameZh":"恶魔之眼守护手串","nameEn":"Evil Eye Protection Bracelet","stone":"Black Obsidian 黑曜石","priceCents":2499,"compareCents":3999,"hue":222,"intentions":["protection","calm"],"symbolZh":"恶魔之眼：象征抵御负能量的守护符号","symbolEn":"Evil Eye — a symbol of protection against negativity","descZh":"黑曜石传统上被认为有助 grounding 与防护；搭配守护符号恶魔之眼，提醒自己守住自己的能量。","descEn":"Black obsidian is traditionally believed to ground and shield. Paired with the Evil Eye, a centuries-old protection symbol — a daily reminder to keep your energy your own."},
+{"id":2,"nameZh":"黄水晶丰盛手串","nameEn":"Citrine Prosperity Bracelet","stone":"Citrine 黄水晶","priceCents":2799,"compareCents":4499,"hue":42,"intentions":["wealth","luck"],"symbolZh":"钱币吊坠：象征丰盛与流动","symbolEn":"Coin charm — a symbol of abundance and flow","descZh":"黄水晶传统上与丰盛、自信相联，被称作「商人之石」，象征你正在积累的丰盛。","descEn":"Citrine is traditionally associated with prosperity and confidence — the 'merchant's stone'. Wear it as a symbol of the abundance you're building."},
+{"id":3,"nameZh":"粉水晶爱意手串","nameEn":"Rose Quartz Love Bracelet","stone":"Rose Quartz 粉水晶","priceCents":2299,"compareCents":3599,"hue":340,"intentions":["love","calm"],"symbolZh":"莲花：象征敞开心扉的新开始","symbolEn":"Lotus — a symbol of open-hearted new beginnings","descZh":"粉水晶传统上象征爱与温柔——对他人，也对自己。莲花吊坠标记一个更柔软的新篇章。","descEn":"Rose quartz is traditionally believed to symbolize love and gentleness — toward others and yourself. The lotus charm marks a softer chapter."},
+{"id":4,"nameZh":"紫水晶平静手串","nameEn":"Amethyst Calm Bracelet","stone":"Amethyst 紫水晶","priceCents":2399,"compareCents":3799,"hue":272,"intentions":["calm","protection"],"symbolZh":"月亮吊坠：象征休憩与直觉","symbolEn":"Moon charm — a symbol of rest and intuition","descZh":"紫水晶传统上与平静、清晰直觉相联，是忙碌思绪与睡前仪式的好伙伴。","descEn":"Amethyst is traditionally associated with calm and clear intuition. A quiet companion for busy minds and bedtime rituals."},
+{"id":5,"nameZh":"红绳好运手链","nameEn":"Red String Luck Bracelet","stone":"Garnet 石榴石","priceCents":1899,"compareCents":2999,"hue":0,"intentions":["luck","love"],"symbolZh":"红绳：象征好运与缘分","symbolEn":"Red string — a symbol of luck and connection","descZh":"红绳在许多文化中象征好运与缘分，石榴石点缀象征活力与真心。","descEn":"The red string is worn across cultures as a symbol of luck and fate. Garnet accents symbolize vitality and devotion."},
+{"id":6,"nameZh":"法蒂玛之手新程手串","nameEn":"Hamsa New Beginnings Bracelet","stone":"Moonstone 月光石","priceCents":2699,"compareCents":4299,"hue":200,"intentions":["beginnings","protection"],"symbolZh":"法蒂玛之手：象征祝福与守护","symbolEn":"Hamsa hand — a symbol of blessing and protection","descZh":"月光石传统上象征新开始与内在成长，法蒂玛之手把祝福带进你的新篇章。","descEn":"Moonstone is traditionally believed to symbolize new beginnings and inner growth. The Hamsa hand carries a blessing into your next chapter."},
+{"id":7,"nameZh":"绿东陵机遇手串","nameEn":"Green Aventurine Opportunity Bracelet","stone":"Green Aventurine 绿东陵","priceCents":2199,"compareCents":3499,"hue":140,"intentions":["wealth","luck","beginnings"],"symbolZh":"四叶草：象征幸运机遇","symbolEn":"Four-leaf clover — a symbol of lucky chances","descZh":"绿东陵传统上被称作「机遇之石」，象征当机会之门打开时勇敢说 yes。","descEn":"Green aventurine is traditionally called the 'stone of opportunity'. A symbol for saying yes when the door opens."},
+{"id":8,"nameZh":"虎眼石自信手串","nameEn":"Tiger Eye Confidence Bracelet","stone":"Tiger Eye 虎眼石","priceCents":2599,"compareCents":3999,"hue":28,"intentions":["wealth","beginnings"],"symbolZh":"太阳吊坠：象征勇气与被看见","symbolEn":"Sun charm — a symbol of courage and visibility","descZh":"虎眼石传统上与勇气、专注相联；太阳吊坠提醒你大方占据属于自己的位置。","descEn":"Tiger eye is traditionally associated with courage and focus. Wear the sun as a reminder to take up your space."}
+];
+const GLYPH={1:"◉",2:"◎",3:"❀",4:"☾",5:"∞",6:"✋",7:"♣",8:"☀"};
+const INTENTIONS=["protection","wealth","love","calm","luck","beginnings"];
+const INT_LABEL={protection:["Protection","守护"],wealth:["Abundance","丰盛"],love:["Love","爱"],calm:["Calm","平静"],luck:["Luck","好运"],beginnings:["New Beginnings","新开始"]};
+const ARCHETYPE={
+protection:{en:"The Guardian",zh:"守护者",affEn:"My energy is mine to keep. I choose what I let in.",affZh:"我的能量由我守护，我选择让什么进来。",handEn:"Left wrist — the receiving side, to filter what reaches you.",handZh:"左手——接收侧，过滤进入你能量场的事物。",ritualEn:"Once a week, rest the bracelet on a windowsill overnight and set one clear boundary for the week ahead.",ritualZh:"每周一次，把手串放在窗台过夜，并为接下来一周设一条清晰的边界。"},
+wealth:{en:"The Abundance Manifestor",zh:"丰盛显化者",affEn:"Abundance flows toward the value I create.",affZh:"丰盛流向我创造的价值。",handEn:"Left wrist — the receiving side, open to income and opportunity.",handZh:"左手——接收侧，向收入与机会敞开。",ritualEn:"Hold the bracelet each morning and name one concrete money goal for the day before you check your phone.",ritualZh:"每天早上握住手串，在看手机之前，先说出今天一个具体的金钱目标。"},
+love:{en:"The Open Heart",zh:"敞开心扉者",affEn:"I give love freely and receive it without fear.",affZh:"我自在地给出爱，也无惧地接收爱。",handEn:"Left wrist — closest to the heart's receiving side.",handZh:"左手——更靠近心的接收侧。",ritualEn:"Before bed, hold the bracelet and send one kind thought to someone — including yourself.",ritualZh:"睡前握住手串，把一个善意的念头送给某个人——也包括你自己。"},
+calm:{en:"The Still Mind",zh:"静心者",affEn:"My mind can rest. I do not have to carry everything tonight.",affZh:"我的心可以休息，今晚不必扛起一切。",handEn:"Left wrist — to soften incoming noise during the day.",handZh:"左手——柔化白天涌入的噪音。",ritualEn:"Keep the bracelet by your bed; take three slow breaths holding it before sleep, phone in another room.",ritualZh:"把手串放在床边；睡前握着它做三次深呼吸，手机放去另一个房间。"},
+luck:{en:"The Lucky One",zh:"幸运儿",affEn:"Chance favors me because I show up and say yes.",affZh:"机会偏爱我，因为我出现并说 yes。",handEn:"Right wrist — the action side, to meet chance halfway.",handZh:"右手——行动侧，主动迎向机会。",ritualEn:"Touch the bracelet before any small risk — a message, an application, a door you almost didn't open.",ritualZh:"每次小冒险之前摸一下手串——一条消息、一次申请、一扇差点没推开的门。"},
+beginnings:{en:"The New Chapter",zh:"新篇章开启者",affEn:"I release the old chapter with gratitude and begin again.",affZh:"我带着感谢放下旧篇章，重新开始。",handEn:"Right wrist — the action side, for building the new chapter.",handZh:"右手——行动侧，用来建设新篇章。",ritualEn:"On the first morning of each week, put the bracelet on slowly and state your one intention out loud.",ritualZh:"每周第一个清晨，慢慢戴上手串，大声说出你这周的一个意图。"}
+};
+/* ============ i18n ============ */
+let lang=localStorage.getItem("ll_lang")||"en";
+const L=(en,zh)=>lang==="zh"?zh:en;
+const money=c=>"$"+(c/100).toFixed(2);
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+/* ============ State ============ */
+let view="home", filter="all", detailId=null, detailQty=1;
+let cart=JSON.parse(localStorage.getItem("ll_cart")||"[]");
+let quiz=null, report=null, shipMethod="standard", lastOrder=null;
+function saveCart(){localStorage.setItem("ll_cart",JSON.stringify(cart))}
+function cartCount(){return cart.reduce((a,c)=>a+c.qty,0)}
+function cartSubtotal(){return cart.reduce((a,c)=>{const p=PRODUCTS.find(x=>x.id===c.id);return a+(p?p.priceCents*c.qty:0)},0)}
+/* ============ Astrology ============ */
+const ZODIAC=[
+["Capricorn","摩羯座","Earth","土象","Saturn","土星","Garnet 石榴石",1,19],["Aquarius","水瓶座","Air","风象","Uranus","天王星","Amethyst 紫水晶",2,18],
+["Pisces","双鱼座","Water","水象","Neptune","海王星","Aquamarine 海蓝宝",3,20],["Aries","白羊座","Fire","火象","Mars","火星","Diamond 钻石",4,19],
+["Taurus","金牛座","Earth","土象","Venus","金星","Emerald 祖母绿",5,20],["Gemini","双子座","Air","风象","Mercury","水星","Pearl 珍珠",6,20],
+["Cancer","巨蟹座","Water","水象","Moon","月亮","Ruby 红宝石",7,22],["Leo","狮子座","Fire","火象","Sun","太阳","Peridot 橄榄石",8,22],
+["Virgo","处女座","Earth","土象","Mercury","水星","Sapphire 蓝宝石",9,22],["Libra","天秤座","Air","风象","Venus","金星","Opal 欧泊",10,22],
+["Scorpio","天蝎座","Water","水象","Pluto","冥王星","Topaz 托帕石",11,21],["Sagittarius","射手座","Fire","火象","Jupiter","木星","Turquoise 绿松石",12,21],
+["Capricorn","摩羯座","Earth","土象","Saturn","土星","Garnet 石榴石",12,31]];
+function sunSign(m,d){for(const z of ZODIAC){if(m<z[7]||(m===z[7]&&d<=z[8]))return z}return ZODIAC[12]}
+function lifePath(y,m,d){let s=String(y)+String(m).padStart(2,"0")+String(d).padStart(2,"0");let n=[...s].reduce((a,c)=>a+ +c,0);while(n>9&&n!==11&&n!==22){n=[...String(n)].reduce((a,c)=>a+ +c,0)}return n}
+const ANIMALS=[["Rat","鼠"],["Ox","牛"],["Tiger","虎"],["Rabbit","兔"],["Dragon","龙"],["Snake","蛇"],["Horse","马"],["Goat","羊"],["Monkey","猴"],["Rooster","鸡"],["Dog","狗"],["Pig","猪"]];
+const STEMS=[["Jia","甲","Wood","木"],["Yi","乙","Wood","木"],["Bing","丙","Fire","火"],["Ding","丁","Fire","火"],["Wu","戊","Earth","土"],["Ji","己","Earth","土"],["Geng","庚","Metal","金"],["Xin","辛","Metal","金"],["Ren","壬","Water","水"],["Gui","癸","Water","水"]];
+function chineseZodiac(date){
+ let year=date.getFullYear();
+ try{const parts=new Intl.DateTimeFormat("en-u-ca-chinese",{year:"numeric"}).formatToParts(date);const rel=parts.find(p=>p.type==="relatedYear");if(rel)year=parseInt(rel.value,10)}catch(e){}
+ const stem=STEMS[((year-4)%10+10)%10], animal=ANIMALS[((year-4)%12+12)%12];
+ return {year,stem,animal,labelEn:`${stem[0]} ${animal[0]} · ${stem[2]}`,labelZh:`${stem[1]}${animal[1]}年 · ${stem[3]}`};
+}
+function moonPhase(date){
+ const synodic=29.530588853, known=Date.UTC(2000,0,6,18,14);
+ let age=((date.getTime()-known)/86400000)%synodic; if(age<0)age+=synodic;
+ const illum=Math.round((1-Math.cos(2*Math.PI*age/synodic))/2*100);
+ const names=[["New Moon","新月"],["Waxing Crescent","娥眉月"],["First Quarter","上弦月"],["Waxing Gibbous","盈凸月"],["Full Moon","满月"],["Waning Gibbous","亏凸月"],["Last Quarter","下弦月"],["Waning Crescent","残月"]];
+ const idx=Math.floor(((age/synodic)*8+0.5))%8;
+ return {age:age.toFixed(1),illum,name:names[idx]};
+}
+function risingSign(signEn,timeStr){
+ if(!timeStr)return null;
+ const order=["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
+ const zh={Aries:"白羊座",Taurus:"金牛座",Gemini:"双子座",Cancer:"巨蟹座",Leo:"狮子座",Virgo:"处女座",Libra:"天秤座",Scorpio:"天蝎座",Sagittarius:"射手座",Capricorn:"摩羯座",Aquarius:"水瓶座",Pisces:"双鱼座"};
+ const h=parseInt(timeStr.split(":")[0],10)+parseInt(timeStr.split(":")[1]||"0",10)/60;
+ const shift=Math.floor(((h-6+24)%24)/2);
+ const r=order[(order.indexOf(signEn)+shift)%12];
+ return {en:r+" Rising",zh:zh[r]+"上升"};
+}
+function astroProfile(name,dob,time){
+ const [y,m,d]=dob.split("-").map(Number);
+ const date=new Date(y,m-1,d,12,0,0);
+ const z=sunSign(m,d);
+ return {name,dob,time:time||"",signEn:z[0],signZh:z[1],elementEn:z[2],elementZh:z[3],planetEn:z[4],planetZh:z[5],birthstone:z[6],
+  lifePath:lifePath(y,m,d),chinese:chineseZodiac(date),moon:moonPhase(date),rising:risingSign(z[0],time)};
+}
+/* ============ Quiz questions ============ */
+const QUESTIONS=[
+{qEn:"What is asking for your attention most right now?",qZh:"此刻最牵动你的是什么？",opts:[
+ ["Money and career growth","金钱与事业成长",{wealth:3,beginnings:1}],
+ ["A relationship — or the wish for one","一段关系——或对关系的期待",{love:3,calm:1}],
+ ["Feeling drained by people and noise","被人际与噪音耗竭",{protection:3,calm:2}],
+ ["A big change I keep postponing","一个我一直拖延的大改变",{beginnings:3,luck:1}],
+ ["Wanting a lucky break","想要一次幸运的转机",{luck:3,wealth:1}]]},
+{scale:true,qEn:"How heavy does life feel lately?",qZh:"最近生活给你的沉重感有多强？",loEn:"Light",loZh:"轻松",hiEn:"Very heavy",hiZh:"非常沉重",weights:{calm:1.2,protection:0.8}},
+{qEn:"When money comes in, your first instinct is…",qZh:"钱进来时，你的第一反应是……",opts:[
+ ["Save it before it disappears","先存起来，怕它消失",{wealth:2,protection:1}],
+ ["Invest in myself or my work","投资自己或事业",{wealth:3,beginnings:1}],
+ ["Treat someone I love","请爱的人享受一下",{love:2,luck:1}],
+ ["It is gone before I notice","还没注意就花完了",{wealth:2,calm:1}],
+ ["Money rarely feels like the point","钱很少是我在意的点",{calm:2,love:1}]]},
+{qEn:"In love, you most want to feel…",qZh:"在爱里，你最想感受到……",opts:[
+ ["Chosen and secure","被坚定选择、有安全感",{love:3,protection:1}],
+ ["Free and understood","自由且被理解",{love:2,beginnings:1}],
+ ["Calm, not anxious","平静，而不是焦虑",{calm:3,love:1}],
+ ["Excited again, like the start","重新心动，像刚开始",{love:2,luck:1}],
+ ["At peace with myself first","先与自己和解",{calm:2,love:2}]]},
+{scale:true,qEn:"How strong is your confidence and drive these days?",qZh:"最近你的自信与行动力有多强？",loEn:"Very low",loZh:"很低",hiEn:"Very strong",hiZh:"很强",weights:{wealth:-0.9,beginnings:-0.9,luck:-0.5},invert:true},
+{qEn:"How do you usually meet change?",qZh:"你通常如何面对改变？",opts:[
+ ["I plan carefully, then move","仔细计划，再行动",{beginnings:2,wealth:1}],
+ ["I jump and figure it out","先跳再说，边做边想",{luck:2,beginnings:2}],
+ ["I resist until I cannot","抗拒到不得不面对",{beginnings:3,calm:1}],
+ ["I look for a sign first","先找一个征兆",{luck:2,protection:1}],
+ ["Change usually finds me","通常是改变来找我",{protection:2,beginnings:1}]]},
+{qEn:"Your sleep and mind at night are…",qZh:"你的睡眠和夜晚的思绪是……",opts:[
+ ["Racing thoughts, hard to switch off","思绪飞转，停不下来",{calm:3}],
+ ["Fine, but I wake up tired","还行，但醒来很累",{calm:2,protection:1}],
+ ["I dream vividly and remember","梦很清晰，记得住",{luck:1,beginnings:1}],
+ ["Good — rest is my strength","很好，休息是我的强项",{wealth:1,luck:1}],
+ ["I avoid going to bed","我会拖延上床",{calm:2,love:1}]]},
+{qEn:"Opportunities in your life tend to…",qZh:"你生活中的机会通常……",opts:[
+ ["Pass by before I act","在我行动前就溜走",{luck:3,beginnings:1}],
+ ["Come when I least expect","在最意想不到时出现",{luck:2}],
+ ["Reward my preparation","回报我的准备",{wealth:2,luck:1}],
+ ["Feel risky to take","感觉拿了有风险",{protection:2,luck:1}],
+ ["Go to louder people","被更张扬的人拿走",{wealth:2,beginnings:1}]]},
+{qEn:"How visible do you allow yourself to be?",qZh:"你允许自己被看见到什么程度？",opts:[
+ ["I shrink to keep the peace","我会缩小自己换安宁",{beginnings:2,protection:1}],
+ ["Visible at work, invisible in life","工作中可见，生活中隐形",{love:2,wealth:1}],
+ ["I am ready to be seen more","我准备好被更多看见",{wealth:2,beginnings:2}],
+ ["Attention drains me","关注让我耗竭",{protection:3,calm:1}],
+ ["I shine for people I love","我只为爱的人发光",{love:3}]]},
+{qEn:"In the next 90 days, your deepest wish is…",qZh:"未来 90 天，你最深的愿望是……",opts:[
+ ["More income and stability","更多收入与稳定",{wealth:3}],
+ ["Love that feels safe","一份安心的爱",{love:3}],
+ ["Peace in my head and home","头脑与家里的安宁",{calm:3,protection:1}],
+ ["A fresh start that sticks","一个真正站稳的新开始",{beginnings:3}],
+ ["One lucky door opening","一扇幸运之门打开",{luck:3}]]}
+];
+/* ============ Tarot: 22 Major Arcana ============ */
+const TAROT=[
+["The Fool","愚者","a leap of faith","纵身一跃的勇气"],["The Magician","魔术师","willpower and resources","意志与资源"],
+["The High Priestess","女祭司","intuition and mystery","直觉与奥秘"],["The Empress","皇后","nurture and abundance","滋养与丰盛"],
+["The Emperor","皇帝","structure and authority","秩序与权威"],["The Hierophant","教皇","tradition and guidance","传统与指引"],
+["The Lovers","恋人","choice and union","选择与结合"],["The Chariot","战车","drive and victory","驱动力与胜利"],
+["Strength","力量","gentle courage","温柔的勇气"],["The Hermit","隐者","inner searching","向内探索"],
+["Wheel of Fortune","命运之轮","a turning point","命运的转折"],["Justice","正义","truth and balance","真相与平衡"],
+["The Hanged Man","倒吊人","a new perspective","全新的视角"],["Death","死神","an ending that frees you","带来解脱的结束"],
+["Temperance","节制","patience and flow","耐心与流动"],["The Devil","恶魔","attachment to release","需要放下的执着"],
+["The Tower","高塔","sudden truth","突如其来的真相"],["The Star","星星","hope and healing","希望与疗愈"],
+["The Moon","月亮","dreams and the unseen","梦境与未见之物"],["The Sun","太阳","joy and clarity","喜悦与明朗"],
+["Judgement","审判","awakening and calling","觉醒与召唤"],["The World","世界","completion and wholeness","圆满与完整"]];
+/* ============ Rendering helpers ============ */
+const app=document.getElementById("app");
+function visualStyle(p){return `background:radial-gradient(circle at 30% 25%,hsl(${p.hue},85%,72%),hsl(${p.hue},70%,42%) 55%,hsl(${(p.hue+40)%360},65%,22%))`}
+function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+function chrome(){
+ document.documentElement.lang=lang==="zh"?"zh-CN":"en";
+ document.getElementById("navQuiz").textContent=L("✦ Reading","✦ 测评");
+ document.getElementById("navShop").textContent=L("Shop","商店");
+ document.getElementById("langBtn").textContent=lang==="zh"?"EN":"中文";
+ document.getElementById("navCart").innerHTML=esc(L("Cart","购物车"))+(cartCount()?`<span class="cartcount">${cartCount()}</span>`:"");
+ document.getElementById("foot").innerHTML=L(
+  "☾ Luna &amp; Luck 灵语阁 — crystals are symbols and reminders; readings are for reflection and entertainment, not medical, financial or professional advice.<br>Test-mode checkout: no real payment is processed yet.",
+  "☾ Luna &amp; Luck 灵语阁——水晶是象征与提醒；测评仅供反思与娱乐，不构成医疗、财务或专业建议。<br>测试模式付款：暂不处理真实支付。");
+}
+function go(v){view=v;render();window.scrollTo({top:0})}
+function toggleLang(){lang=lang==="zh"?"en":"zh";localStorage.setItem("ll_lang",lang);render()}
+function productCard(p,match){
+ return `<article class="card">
+  <div class="visual" style="${visualStyle(p)}">${match!=null?`<span class="matchbadge">${match}% ${L("match","匹配")}</span>`:""}<span class="beads"></span><span class="glyph">${GLYPH[p.id]}</span></div>
+  <div class="cardbody">
+   <h3>${esc(L(p.nameEn,p.nameZh))}</h3><div class="stone">${esc(p.stone)}</div>
+   <div class="tags">${p.intentions.map(i=>`<span class="tag">${esc(INT_LABEL[i][lang==="zh"?1:0])}</span>`).join("")}</div>
+   <p style="color:var(--muted);font-size:.9rem">${esc(L(p.symbolEn,p.symbolZh))}</p>
+   <div class="price">${money(p.priceCents)}<s>${money(p.compareCents)}</s></div>
+   <div class="cardbtns"><button class="btn ghost" onclick="openDetail(${p.id})">${L("Details","详情")}</button>
+   <button class="btn" onclick="addToCart(${p.id},1)">${L("Add to Cart","加入购物车")}</button></div>
+  </div></article>`;
+}
+function renderHome(){
+ const list=filter==="all"?PRODUCTS:PRODUCTS.filter(p=>p.intentions.includes(filter));
+ app.innerHTML=`
+ <section class="hero"><div class="moon">☾</div>
+  <h1>${L("Your energy, <em>read professionally.</em><br>Your crystal, matched precisely.","你的能量，<em>专业解读。</em><br>你的水晶，精准匹配。")}</h1>
+  <p>${L("A three-stage reading — birth chart, 10-question energy diagnosis, and a tarot three-card spread — ending in a personal report and the bracelet matched to your dominant intention.","三阶段测评——星盘档案、10 题能量诊断、塔罗三牌阵——最终生成专属报告，并匹配最适合你主导意图的手串。")}</p>
+  <button class="btn" onclick="startQuiz()">${L("✦ Start My Free Reading","✦ 开始免费测评")}</button>
+  <div class="stages">
+   <div class="stage"><div class="n">Ⅰ</div><h3>${L("Birth Chart","星盘档案")}</h3><p>${L("Sun sign, element, ruling planet, life path, zodiac &amp; birth moon","星座、元素、守护行星、生命灵数、生肖与出生月相")}</p></div>
+   <div class="stage"><div class="n">Ⅱ</div><h3>${L("Energy Diagnosis","能量诊断")}</h3><p>${L("10 questions across six energy dimensions","10 道题，覆盖六大能量维度")}</p></div>
+   <div class="stage"><div class="n">Ⅲ</div><h3>${L("Tarot Spread","塔罗三牌阵")}</h3><p>${L("Past · Present · Future from the 22 Major Arcana","从 22 张大阿尔卡纳抽过去·现在·未来")}</p></div>
+  </div></section>
+ <h2 class="sec" id="shop">${L("Crystal Bracelets","水晶手串")}</h2>
+ <p class="sub">${L("Chosen by intention. Free standard shipping over $50.","按意图挑选。满 $50 免标准运费。")}</p>
+ <div class="chips">
+  <button class="chip ${filter==="all"?"on":""}" onclick="setFilter('all')">${L("All","全部")}</button>
+  ${INTENTIONS.map(i=>`<button class="chip ${filter===i?"on":""}" onclick="setFilter('${i}')">${esc(INT_LABEL[i][lang==="zh"?1:0])}</button>`).join("")}
+ </div>
+ <div class="grid">${list.map(p=>productCard(p)).join("")}</div>`;
+}
+function setFilter(f){filter=f;renderHome()}
+function openDetail(id){detailId=id;detailQty=1;view="detail";render();window.scrollTo({top:0})}
+function renderDetail(){
+ const p=PRODUCTS.find(x=>x.id===detailId); if(!p){go("home");return}
+ const match=report?report.matches[p.id]:null;
+ app.innerHTML=`<div class="detail">
+  <div class="visual" style="${visualStyle(p)}">${match!=null?`<span class="matchbadge">${match}% ${L("match","匹配")}</span>`:""}<span class="beads"></span><span class="glyph">${GLYPH[p.id]}</span></div>
+  <div>
+   <button class="hbtn" onclick="go('home')">← ${L("Back to shop","返回商店")}</button>
+   <h1 style="margin:16px 0 6px;font-size:1.7rem">${esc(L(p.nameEn,p.nameZh))}</h1>
+   <div class="stone" style="font-size:1rem">${esc(p.stone)}</div>
+   <div class="tags" style="margin:12px 0">${p.intentions.map(i=>`<span class="tag">${esc(INT_LABEL[i][lang==="zh"?1:0])}</span>`).join("")}</div>
+   <p style="color:var(--gold);margin-bottom:10px">${esc(L(p.symbolEn,p.symbolZh))}</p>
+   <p style="color:var(--muted)">${esc(L(p.descEn,p.descZh))}</p>
+   <div class="price" style="font-size:1.6rem;margin:20px 0">${money(p.priceCents)}<s>${money(p.compareCents)}</s></div>
+   <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+    <span class="qty"><button onclick="chgQty(-1)" aria-label="minus">−</button><b id="dq">${detailQty}</b><button onclick="chgQty(1)" aria-label="plus">+</button></span>
+    <button class="btn" onclick="addToCart(${p.id},detailQty)">${L("Add to Cart","加入购物车")}</button>
+    <button class="btn ghost" onclick="addToCart(${p.id},detailQty,true)">${L("Buy Now","立即购买")}</button>
+   </div>
+   <p style="color:var(--muted);font-size:.88rem;margin-top:18px">${L("Free standard shipping on orders over $50 · 30-day easy returns · Each bracelet is cleansed and intention-set before dispatch.","满 $50 免标准运费 · 30 天无忧退货 · 每条手串发货前都会净化并注入意图。")}</p>
+  </div></div>`;
+}
+function chgQty(d){detailQty=Math.max(1,Math.min(9,detailQty+d));document.getElementById("dq").textContent=detailQty}
+function addToCart(id,qty,buyNow){
+ const line=cart.find(c=>c.id===id);
+ if(line)line.qty=Math.min(9,line.qty+qty);else cart.push({id,qty});
+ saveCart();chrome();
+ if(buyNow){go("checkout")}else toast(L("Added to cart ✓","已加入购物车 ✓"));
+}
+function setLineQty(id,qty){
+ if(qty<=0)cart=cart.filter(c=>c.id!==id);
+ else{const l=cart.find(c=>c.id===id);if(l)l.qty=Math.min(9,qty)}
+ saveCart();render();
+}
+function totals(){
+ const sub=cartSubtotal();
+ const ship=shipMethod==="express"?1295:(sub>=5000||sub===0?0:495);
+ return {sub,ship,total:sub+ship};
+}
+function totalsHtml(){
+ const t=totals();
+ return `<div class="totals">
+  <div class="row"><span>${L("Subtotal","小计")}</span><span>${money(t.sub)}</span></div>
+  <div class="row"><span>${L("Shipping","运费")}</span><span>${t.ship===0?`<span class="free">${L("FREE","免邮")}</span>`:money(t.ship)}</span></div>
+  ${shipMethod==="standard"&&t.sub<5000?`<div class="row"><span>${L("Add","再加")} ${money(5000-t.sub)} ${L("for free standard shipping","即可免标准运费")}</span><span></span></div>`:""}
+  <div class="row grand"><span>${L("Total","总计")}</span><span>${money(t.total)}</span></div></div>`;
+}
+function renderCart(){
+ if(!cart.length){app.innerHTML=`<div class="empty"><div style="font-size:3rem">☾</div><h2 style="margin:12px 0">${L("Your cart is empty","购物车是空的")}</h2><p>${L("Take the reading and meet your matched crystal.","做一次测评，遇见与你匹配的水晶。")}</p><br><button class="btn" onclick="startQuiz()">${L("Start Reading","开始测评")}</button></div>`;return}
+ app.innerHTML=`<div class="panel" style="max-width:820px"><h2>${L("Your Cart","购物车")}</h2><div style="height:14px"></div>
+ ${cart.map(c=>{const p=PRODUCTS.find(x=>x.id===c.id);return `<div class="cartline">
+   <div class="thumb" style="${visualStyle(p)}">${GLYPH[p.id]}</div>
+   <div class="grow"><b>${esc(L(p.nameEn,p.nameZh))}</b><div style="color:var(--muted);font-size:.88rem">${esc(p.stone)} · ${money(p.priceCents)}</div>
+   <button class="remove" onclick="setLineQty(${p.id},0)">${L("Remove","移除")}</button></div>
+   <span class="qty"><button onclick="setLineQty(${p.id},${c.qty-1})">−</button><b>${c.qty}</b><button onclick="setLineQty(${p.id},${c.qty+1})">+</button></span>
+   <b>${money(p.priceCents*c.qty)}</b></div>`}).join("")}
+ ${totalsHtml()}
+ <div class="navrow"><button class="btn ghost" onclick="go('home')">${L("Continue Shopping","继续购物")}</button><span class="spacer"></span>
+ <button class="btn" onclick="go('checkout')">${L("Checkout →","去付款 →")}</button></div></div>`;
+}
+/* ============ Quiz flow ============ */
+function startQuiz(){
+ quiz={stage:1,name:"",dob:"",time:"",answers:new Array(QUESTIONS.length).fill(null),qi:0,
+  deck:shuffle([...Array(22).keys()]).slice(0,9),picks:[]};
+ view="quiz";render();window.scrollTo({top:0});
+}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function segBar(stage){
+ const labels=[L("Ⅰ Birth Chart","Ⅰ 星盘档案"),L("Ⅱ Energy Diagnosis","Ⅱ 能量诊断"),L("Ⅲ Tarot Spread","Ⅲ 塔罗三牌阵")];
+ return `<div class="segbar">${[1,2,3].map(i=>`<i class="${i<=stage?"on":""}"></i>`).join("")}</div>
+ <div class="seglabels">${labels.map((s,i)=>`<span style="${i+1===stage?"color:var(--gold);font-weight:700":""}">${s}</span>`).join("")}</div>`;
+}
+function renderQuiz(){
+ if(quiz.stage===1)return renderStage1();
+ if(quiz.stage===2)return renderStage2();
+ return renderStage3();
+}
+function renderStage1(){
+ app.innerHTML=`<div class="panel">${segBar(1)}
+ <h2>${L("Stage Ⅰ · Your Birth Chart","第一阶段 · 你的星盘档案")}</h2>
+ <p class="hint">${L("Your birth moment anchors the whole reading: sun sign, element, ruling planet, life path, Chinese zodiac and the moon you were born under.","你的出生时刻是整场测评的锚点：星座、元素、守护行星、生命灵数、生肖与出生月相。")}</p>
+ <label>${L("Your name","你的名字")}</label>
+ <input id="qName" maxlength="40" placeholder="${L("e.g. Luna","例如：小月")}" value="${esc(quiz.name)}" oninput="quiz.name=this.value;updatePreview()">
+ <div class="formgrid"><div><label>${L("Date of birth","出生日期")}</label>
+ <input id="qDob" type="date" min="1920-01-01" max="${new Date().toISOString().slice(0,10)}" value="${quiz.dob}" onchange="quiz.dob=this.value;updatePreview()"></div>
+ <div><label>${L("Time of birth (optional, for Rising sign)","出生时间（可选，用于上升星座）")}</label>
+ <input id="qTime" type="time" value="${quiz.time}" onchange="quiz.time=this.value;updatePreview()"></div></div>
+ <div class="preview" id="preview"></div>
+ <p class="err" id="qErr"></p>
+ <div class="navrow"><span class="spacer"></span>
+ <button class="btn" onclick="toStage2()">${L("Continue to Energy Diagnosis →","继续能量诊断 →")}</button></div></div>`;
+ updatePreview();
+}
+function updatePreview(){
+ const box=document.getElementById("preview"); if(!box)return;
+ if(!quiz.dob){box.className="preview";box.innerHTML="";return}
+ const a=astroProfile(quiz.name||L("Seeker","寻光者"),quiz.dob,quiz.time);
+ box.className="preview show";
+ box.innerHTML=`<b>✦ ${L("Live chart preview","星盘实时预览")}</b><div class="row">
+  <span>${L("Sun","太阳星座")} <b>${esc(L(a.signEn,a.signZh))}</b></span>
+  <span>${L("Element","元素")} <b>${esc(L(a.elementEn,a.elementZh))}</b></span>
+  <span>${L("Ruling planet","守护行星")} <b>${esc(L(a.planetEn,a.planetZh))}</b></span>
+  <span>${L("Life Path","生命灵数")} <b>${a.lifePath}</b></span>
+  ${a.rising?`<span><b>${esc(L(a.rising.en,a.rising.zh))}</b></span>`:""}
+ </div>`;
+}
+function toStage2(){
+ const err=document.getElementById("qErr");
+ if(!quiz.name.trim()||!quiz.dob){
+  err.textContent=L("Please enter your name and date of birth so we can cast your chart.","请填写名字和出生日期，才能为你建星盘。");
+  err.className="err show";return}
+ quiz.stage=2;quiz.qi=0;render();window.scrollTo({top:0});
+}
+function renderStage2(){
+ const q=QUESTIONS[quiz.qi], total=QUESTIONS.length, cur=quiz.answers[quiz.qi];
+ let body="";
+ if(q.scale){
+  body=`<div class="scale">${[1,2,3,4,5].map(v=>`<button class="${cur===v?"sel":""}" onclick="answer(${v})">${v}<small>${v===1?esc(L(q.loEn,q.loZh)):v===5?esc(L(q.hiEn,q.hiZh)):""}</small></button>`).join("")}</div>`;
+ }else{
+  body=`<div class="opts">${q.opts.map((o,i)=>`<button class="opt ${cur===i?"sel":""}" onclick="answer(${i})"><span class="letter">${"ABCDE"[i]}</span><span>${esc(L(o[0],o[1]))}</span></button>`).join("")}</div>`;
+ }
+ app.innerHTML=`<div class="panel">${segBar(2)}
+ <h2>${L("Stage Ⅱ · Energy Diagnosis","第二阶段 · 能量诊断")}</h2>
+ <p class="hint">${L("Question","第")} ${quiz.qi+1} / ${total} ${lang==="zh"?"题":""} · ${L("Answer with your first instinct — there are no wrong answers.","凭第一直觉作答——没有错误答案。")}</p>
+ <div class="qbar"><i style="width:${(quiz.qi)/total*100}%"></i></div>
+ <h3 style="font-size:1.2rem">${esc(L(q.qEn,q.qZh))}</h3>${body}
+ <div class="navrow">
+  <button class="btn ghost" onclick="quizBack()">${quiz.qi===0?L("← Birth Chart","← 星盘档案"):L("← Previous","← 上一题")}</button>
+  <span class="spacer"></span>
+  ${cur!=null?`<button class="btn small" onclick="quizNext()">${quiz.qi===total-1?L("To Tarot Spread →","进入塔罗牌阵 →"):L("Next →","下一题 →")}</button>`:""}
+ </div></div>`;
+}
+function answer(v){quiz.answers[quiz.qi]=v;setTimeout(quizNext,180)}
+function quizNext(){
+ if(quiz.qi<QUESTIONS.length-1){quiz.qi++;render()}
+ else{quiz.stage=3;render();window.scrollTo({top:0})}
+}
+function quizBack(){
+ if(quiz.qi>0){quiz.qi--;render()}else{quiz.stage=1;render()}
+}
+function renderStage3(){
+ const pos=[L("Past","过去"),L("Present","现在"),L("Future","未来")];
+ app.innerHTML=`<div class="panel">${segBar(3)}
+ <h2>${L("Stage Ⅲ · Tarot Three-Card Spread","第三阶段 · 塔罗三牌阵")}</h2>
+ <p class="hint">${L("Nine cards from the 22 Major Arcana lie before you. Breathe, then choose three — in the order Past, Present, Future. Tap again to unchoose.","22 张大阿尔卡纳中的九张在你面前。深呼吸，按过去、现在、未来的顺序选三张。再点一次可取消。")}</p>
+ <div class="slots">${pos.map((p,i)=>`<span class="slot ${quiz.picks[i]!=null?"full":""}">${p}${quiz.picks[i]!=null?" · "+esc(L(TAROT[quiz.picks[i]][0],TAROT[quiz.picks[i]][1])):""}</span>`).join("")}</div>
+ <div class="tarotgrid">${quiz.deck.map(idx=>{
+   const pi=quiz.picks.indexOf(idx);
+   return `<button class="tcard ${pi>=0?"picked":""}" onclick="pickCard(${idx})">
+    ${pi>=0?`<span class="pos">${pos[pi]}</span>`:"<small>MAJOR ARCANA</small>"}
+    <span>${pi>=0?"✦":"☾"}</span>
+    ${pi>=0?`<small style="letter-spacing:0;font-size:.8rem;color:var(--gold)">${esc(L(TAROT[idx][0],TAROT[idx][1]))}</small>`:"<small>LUNA &amp; LUCK</small>"}
+   </button>`}).join("")}</div>
+ <div class="navrow"><button class="btn ghost" onclick="quiz.stage=2;quiz.qi=${QUESTIONS.length-1};render()">${L("← Diagnosis","← 能量诊断")}</button>
+ <span class="spacer"></span>
+ <button class="btn" ${quiz.picks.length===3?"":"disabled"} onclick="analyze()">${L("✦ Reveal My Report","✦ 解读我的星盘报告")}</button></div></div>`;
+}
+function pickCard(idx){
+ const i=quiz.picks.indexOf(idx);
+ if(i>=0)quiz.picks.splice(i,1);
+ else if(quiz.picks.length<3)quiz.picks.push(idx);
+ render();
+}
+function scoreAnswers(){
+ const s={};INTENTIONS.forEach(i=>s[i]=4);
+ QUESTIONS.forEach((q,qi)=>{
+  const a=quiz.answers[qi]; if(a==null)return;
+  if(q.scale){
+   const v=q.invert?(6-a):a;
+   Object.entries(q.weights).forEach(([k,w])=>{s[k]+=Math.abs(w)*v});
+  }else{
+   Object.entries(q.opts[a][2]).forEach(([k,w])=>{s[k]+=w});
+  }
+ });
+ const max=Math.max(...Object.values(s)), min=Math.min(...Object.values(s));
+ const pct={};INTENTIONS.forEach(i=>{pct[i]=Math.round(38+ (max===min?0.5:(s[i]-min)/(max-min))*59)});
+ return {raw:s,pct};
+}
+function analyze(){
+ const ov=document.getElementById("overlay");
+ const steps=[L("Casting your birth chart…","正在排你的星盘…"),L("Reading six energy dimensions…","正在解读六大能量维度…"),
+  L("Turning your three tarot cards…","正在翻开你的三张塔罗牌…"),L("Matching your crystal…","正在匹配你的水晶…")];
+ document.getElementById("ovTitle").textContent=L("Reading your stars","解读星盘中");
+ ov.classList.add("show");
+ let i=0;const stepEl=document.getElementById("ovStep");stepEl.textContent=steps[0];
+ const timer=setInterval(()=>{i++;if(i<steps.length)stepEl.textContent=steps[i]},650);
+ setTimeout(()=>{
+  clearInterval(timer);ov.classList.remove("show");
+  buildReport();view="report";render();window.scrollTo({top:0});
+ },2750);
+}
+function buildReport(){
+ const astro=astroProfile(quiz.name.trim(),quiz.dob,quiz.time);
+ const {pct}=scoreAnswers();
+ const ranked=[...INTENTIONS].sort((a,b)=>pct[b]-pct[a]);
+ const primary=ranked[0], secondary=ranked[1];
+ const matches={};
+ PRODUCTS.forEach(p=>{
+  let m=p.intentions.reduce((a,i)=>a+pct[i],0)/p.intentions.length;
+  if(p.intentions.includes(primary))m+=4;
+  matches[p.id]=Math.max(52,Math.min(98,Math.round(m)));
+ });
+ const today=new Date();
+ const seedStr=quiz.dob+today.toISOString().slice(0,10)+quiz.picks.join("-");
+ let hash=0;for(const c of seedStr)hash=(hash*31+c.charCodeAt(0))>>>0;
+ const energyIndex=62+(hash%37);
+ const reportNo="LL-"+today.toISOString().slice(0,10).replace(/-/g,"")+"-"+String(1000+(hash%9000));
+ report={reportNo,astro,pct,primary,secondary,matches,energyIndex,
+  tarot:quiz.picks.map(idx=>({idx,nameEn:TAROT[idx][0],nameZh:TAROT[idx][1],kwEn:TAROT[idx][2],kwZh:TAROT[idx][3]})),
+  answers:quiz.answers.slice(),createdAt:new Date().toISOString()};
+ localStorage.setItem("ll_report",JSON.stringify(report));
+}
+/* ============ Report ============ */
+function summaryText(){
+ const r=report,a=r.astro,arch=ARCHETYPE[r.primary];
+ const top=[...PRODUCTS].sort((x,y)=>r.matches[y.id]-r.matches[x.id])[0];
+ return L(
+ `☾ My Luna & Luck Energy Report ${r.reportNo}\nI am ${arch.en} — ${L(a.signEn,a.signZh)}, Life Path ${a.lifePath}, born under a ${a.moon.name[0]} (${a.moon.illum}% illuminated).\nDominant energy: ${INT_LABEL[r.primary][0]} ${r.pct[r.primary]}% · Secondary: ${INT_LABEL[r.secondary][0]} ${r.pct[r.secondary]}%\nTarot: ${r.tarot.map(t=>t.nameEn).join(" → ")}\nToday's energy index: ${r.energyIndex}/100\nMy matched crystal: ${top.nameEn} (${r.matches[top.id]}% match) ✦`,
+ `☾ 我的 Luna & Luck 灵语阁能量报告 ${r.reportNo}\n我是「${arch.zh}」——${a.signZh}，生命灵数 ${a.lifePath}，出生于${a.moon.name[1]}（照亮度 ${a.moon.illum}%）。\n主导能量：${INT_LABEL[r.primary][1]} ${r.pct[r.primary]}% · 次要：${INT_LABEL[r.secondary][1]} ${r.pct[r.secondary]}%\n塔罗：${r.tarot.map(t=>t.nameZh).join(" → ")}\n今日能量指数：${r.energyIndex}/100\n与我匹配的水晶：${top.nameZh}（匹配度 ${r.matches[top.id]}%）✦`);
+}
+function renderReport(){
+ if(!report){go("home");return}
+ const r=report,a=r.astro,arch=ARCHETYPE[r.primary],arch2=ARCHETYPE[r.secondary];
+ const pos=[L("Past","过去"),L("Present","现在"),L("Future","未来")];
+ const posText=[
+  L(k=>`What shaped you: ${k}. This energy is behind you now — honor it, but do not live there.`,k=>`塑造了你的：${k}。这股能量已经在你身后——尊重它，但不要住在那里。`),
+  L(k=>`Where you stand: ${k}. This is the energy asking for your attention today.`,k=>`你此刻所在：${k}。这是今天最需要你关注的能量。`),
+  L(k=>`What is opening: ${k}. Move toward it with your dominant ${INT_LABEL[r.primary][0].toLowerCase()} energy leading.`,k=>`正在开启的：${k}。带着你主导的${INT_LABEL[r.primary][1]}能量向它走去。`)];
+ const sorted=[...PRODUCTS].sort((x,y)=>r.matches[y.id]-r.matches[x.id]);
+ app.innerHTML=`
+ <div class="panel">
+  <div class="reporthead">
+   <div style="font-size:2rem;color:var(--gold)">☾</div>
+   <div class="reportno">${L("ENERGY REPORT","能量报告")} · ${r.reportNo}</div>
+   <p style="color:var(--muted);margin-top:8px">${esc(a.name)} · ${a.dob}${a.time?" "+a.time:""}</p>
+   <div class="archetype">${esc(L(arch.en,arch.zh))}</div>
+   <p style="color:var(--muted)">${L("Secondary energy","次要能量")}：<b style="color:var(--gold)">${esc(L(arch2.en,arch2.zh))}</b></p>
+   <p class="affirm">“${esc(L(arch.affEn,arch.affZh))}”</p>
+  </div>
+  <h3 style="margin:22px 0 8px">✦ ${L("Six Energy Dimensions","六大能量维度")}</h3>
+  ${INTENTIONS.map(i=>`<div class="dimrow"><span>${esc(INT_LABEL[i][lang==="zh"?1:0])}</span><span class="dimbar"><i style="width:${r.pct[i]}%"></i></span><b>${r.pct[i]}%</b></div>`).join("")}
+  <h3 style="margin:24px 0 4px">✦ ${L("Your Birth Chart","你的星盘档案")}</h3>
+  <div class="kv">
+   <div><small>${L("Sun Sign","太阳星座")}</small><b>${esc(L(a.signEn,a.signZh))}</b></div>
+   <div><small>${L("Element","元素")}</small><b>${esc(L(a.elementEn,a.elementZh))}</b></div>
+   <div><small>${L("Ruling Planet","守护行星")}</small><b>${esc(L(a.planetEn,a.planetZh))}</b></div>
+   ${a.rising?`<div><small>${L("Rising Sign","上升星座")}</small><b>${esc(L(a.rising.en,a.rising.zh))}</b></div>`:""}
+   <div><small>${L("Birthstone","诞生石")}</small><b>${esc(a.birthstone)}</b></div>
+   <div><small>${L("Life Path Number","生命灵数")}</small><b>${a.lifePath}</b></div>
+   <div><small>${L("Chinese Zodiac","生肖五行")}</small><b>${esc(L(a.chinese.labelEn,a.chinese.labelZh))}</b></div>
+   <div><small>${L("Birth Moon","出生月相")}</small><b>${esc(L(a.moon.name[0],a.moon.name[1]))} · ${a.moon.illum}%</b></div>
+  </div>
+  <h3 style="margin:24px 0 4px">✦ ${L("Tarot Three-Card Reading","塔罗三牌阵解读")}</h3>
+  <div class="reading">${r.tarot.map((t,i)=>`<article><h4>${pos[i]} · ${esc(L(t.nameEn,t.nameZh))}</h4><p>${esc(posText[i](L(t.kwEn,t.kwZh)))}</p></article>`).join("")}</div>
+  <div class="bigindex"><div class="num">${r.energyIndex}</div><p style="color:var(--muted)">${L("Today's Energy Index / 100","今日能量指数 / 100")}</p></div>
+  <div class="reading">
+   <article><h4>${L("Which wrist?","戴哪只手？")}</h4><p>${esc(L(arch.handEn,arch.handZh))}</p></article>
+   <article><h4>${L("Cleansing &amp; Intention Ritual","净化与意图仪式")}</h4><p>${esc(L(arch.ritualEn,arch.ritualZh))}</p></article>
+  </div>
+  <h3 style="margin:24px 0 8px">✦ ${L("Share Your Report","分享你的报告")}</h3>
+  <textarea class="summary" id="summaryBox" readonly>${esc(summaryText())}</textarea>
+  <div class="navrow"><button class="btn small" onclick="copySummary()">${L("Copy Report Summary","复制报告摘要")}</button>
+  <span class="spacer"></span><button class="btn ghost small" onclick="startQuiz()">${L("Retake Reading","重新测评")}</button></div>
+ </div>
+ <h2 class="sec">${L("Your Matched Crystals","为你匹配的水晶")}</h2>
+ <p class="sub">${L("Ranked by match with your energy profile.","按与你能量档案的匹配度排序。")}</p>
+ <div class="grid">${sorted.map(p=>productCard(p,r.matches[p.id])).join("")}</div>`;
+}
+async function copySummary(){
+ const box=document.getElementById("summaryBox");
+ try{await navigator.clipboard.writeText(box.value);toast(L("Copied ✓ Paste it anywhere","已复制 ✓ 可粘贴到任何地方"))}
+ catch(e){box.select();document.execCommand("copy");toast(L("Copied ✓","已复制 ✓"))}
+}
+/* ============ Checkout ============ */
+function renderCheckout(){
+ if(!cart.length){go("cart");return}
+ const t=totals();
+ app.innerHTML=`<div class="panel" style="max-width:820px">
+ <h2>${L("Checkout","付款")}</h2>
+ <div class="testbanner">⚠ ${L("<b>Test mode:</b> this checkout does not charge a real card. Use test card <b>4242 4242 4242 4242</b>, any future expiry and any 3-digit CVC. Real payment (Stripe / PayPal) will be connected before launch.","<b>测试模式：</b>本付款页不会真实扣款。请使用测试卡 <b>4242 4242 4242 4242</b>，任意未来有效期与任意 3 位 CVC。正式收款（Stripe / PayPal）将在上线前接入。")}</div>
+ <h3 style="margin-top:18px">${L("Shipping Address","收货地址")}</h3>
+ <div class="formgrid">
+  <div><label>${L("Full name","姓名")}</label><input id="coName" autocomplete="name"></div>
+  <div><label>Email</label><input id="coEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
+  <div class="full"><label>${L("Address","详细地址")}</label><input id="coAddr" autocomplete="street-address"></div>
+  <div><label>${L("City","城市")}</label><input id="coCity" autocomplete="address-level2"></div>
+  <div><label>${L("State / Province","州 / 省")}</label><input id="coState" autocomplete="address-level1"></div>
+  <div><label>${L("ZIP / Postal code","邮编")}</label><input id="coZip" autocomplete="postal-code"></div>
+  <div><label>${L("Country","国家")}</label><input id="coCountry" autocomplete="country-name" placeholder="United States"></div>
+ </div>
+ <h3 style="margin-top:22px">${L("Delivery","配送方式")}</h3>
+ <div class="shipopts">
+  <button class="shipopt ${shipMethod==="standard"?"sel":""}" onclick="shipMethod='standard';render()"><b>${L("Standard","标准配送")}</b> · ${t.sub>=5000?L("FREE","免邮"):"$4.95"}<small>${L("7–12 business days","7–12 个工作日")}${t.sub>=5000?"":L(" · free over $50"," · 满 $50 免邮")}</small></button>
+  <button class="shipopt ${shipMethod==="express"?"sel":""}" onclick="shipMethod='express';render()"><b>${L("Express","加急配送")}</b> · $12.95<small>${L("4–7 business days, tracked","4–7 个工作日，可追踪")}</small></button>
+ </div>
+ <h3 style="margin-top:22px">${L("Payment (test)","付款（测试）")}</h3>
+ <div class="formgrid">
+  <div class="full"><label>${L("Card number","卡号")}</label><input id="coCard" inputmode="numeric" autocomplete="cc-number" placeholder="4242 4242 4242 4242" maxlength="23" oninput="fmtCard(this)"></div>
+  <div><label>${L("Expiry (MM/YY)","有效期 (MM/YY)")}</label><input id="coExp" inputmode="numeric" placeholder="12/28" maxlength="5" oninput="fmtExp(this)"></div>
+  <div><label>CVC</label><input id="coCvc" inputmode="numeric" placeholder="123" maxlength="4"></div>
+ </div>
+ ${report?`<p style="color:var(--muted);font-size:.9rem;margin-top:16px">✦ ${L("Your energy report","你的能量报告")} ${report.reportNo} ${L("will be attached to this order.","将随此订单一同提交。")}</p>`:""}
+ ${totalsHtml()}
+ <p class="err" id="coErr"></p>
+ <div class="navrow"><button class="btn ghost" onclick="go('cart')">${L("← Cart","← 购物车")}</button><span class="spacer"></span>
+ <button class="btn" id="payBtn" onclick="placeOrder()">${L("Pay","付款")} ${money(t.total)} (${L("test","测试")})</button></div>
+ </div>`;
+}
+function fmtCard(el){const v=el.value.replace(/\D/g,"").slice(0,19);el.value=v.replace(/(\d{4})(?=\d)/g,"$1 ")}
+function fmtExp(el){let v=el.value.replace(/\D/g,"").slice(0,4);if(v.length>2)v=v.slice(0,2)+"/"+v.slice(2);el.value=v}
+function luhn(num){let s=0,alt=false;for(let i=num.length-1;i>=0;i--){let d=+num[i];if(alt){d*=2;if(d>9)d-=9}s+=d;alt=!alt}return num.length>=13&&s%10===0}
+function val(id){return document.getElementById(id).value.trim()}
+async function placeOrder(){
+ const err=document.getElementById("coErr");
+ const fail=m=>{err.textContent=m;err.className="err show";err.scrollIntoView({behavior:"smooth",block:"center"})};
+ const name=val("coName"),email=val("coEmail"),addr=val("coAddr"),city=val("coCity"),state=val("coState"),zip=val("coZip"),country=val("coCountry");
+ const card=val("coCard").replace(/\s/g,""),exp=val("coExp"),cvc=val("coCvc");
+ if(!name||!addr||!city||!zip||!country)return fail(L("Please complete your name and shipping address.","请填写完整姓名与收货地址。"));
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return fail(L("Please enter a valid email for your order confirmation.","请填写有效邮箱以接收订单确认。"));
+ if(!luhn(card))return fail(L("Card number looks invalid. In test mode use 4242 4242 4242 4242.","卡号似乎无效。测试模式请用 4242 4242 4242 4242。"));
+ const em=exp.match(/^(\d{2})\/(\d{2})$/);
+ if(!em||+em[1]<1||+em[1]>12)return fail(L("Expiry must be MM/YY.","有效期格式应为 MM/YY。"));
+ const now=new Date(),expDate=new Date(2000+ +em[2],+em[1],0);
+ if(expDate<now)return fail(L("This card has expired.","这张卡已过期。"));
+ if(!/^\d{3,4}$/.test(cvc))return fail(L("CVC must be 3–4 digits.","CVC 应为 3–4 位数字。"));
+ const btn=document.getElementById("payBtn");btn.disabled=true;btn.textContent=L("Placing order…","正在下单…");
+ const t=totals();
+ const orderId="LL-ORD-"+Date.now().toString(36).toUpperCase()+"-"+Math.floor(1000+Math.random()*9000);
+ const order={orderId,createdAt:new Date().toISOString(),testMode:true,
+  items:cart.map(c=>{const p=PRODUCTS.find(x=>x.id===c.id);return{id:p.id,nameEn:p.nameEn,nameZh:p.nameZh,stone:p.stone,qty:c.qty,priceCents:p.priceCents}}),
+  subtotalCents:t.sub,shippingCents:t.ship,totalCents:t.total,shippingMethod:shipMethod,
+  customer:{name,email,address:addr,city,state,zip,country},
+  assessment:report?{reportNo:report.reportNo,primary:report.primary,secondary:report.secondary,pct:report.pct,
+    astro:{name:report.astro.name,dob:report.astro.dob,signEn:report.astro.signEn,lifePath:report.astro.lifePath},
+    tarot:report.tarot.map(x=>x.nameEn),energyIndex:report.energyIndex}:null};
+ let savedTo="local";
+ try{
+  const ctrl=new AbortController();const to=setTimeout(()=>ctrl.abort(),6000);
+  const res=await fetch("https://api-shop.whiimy.dpdns.org/order",{method:"POST",
+   headers:{"Content-Type":"application/json"},body:JSON.stringify(order),signal:ctrl.signal});
+  clearTimeout(to);
+  if(res.ok)savedTo="server";
+ }catch(e){/* offline / API not deployed yet: fall through to local save */}
+ const local=JSON.parse(localStorage.getItem("ll_orders")||"[]");
+ local.push({...order,savedTo});localStorage.setItem("ll_orders",JSON.stringify(local));
+ lastOrder={...order,savedTo};
+ cart=[];saveCart();view="confirm";render();window.scrollTo({top:0});
+}
+function renderConfirm(){
+ if(!lastOrder){go("home");return}
+ const o=lastOrder;
+ app.innerHTML=`<div class="panel" style="text-align:center">
+ <div style="font-size:3rem">✦</div>
+ <h2>${L("Order confirmed","订单已确认")}</h2>
+ <p style="color:var(--gold);font-size:1.15rem;font-weight:800;margin:10px 0">${o.orderId}</p>
+ <p style="color:var(--muted)">${L("Thank you","谢谢你")}, ${esc(o.customer.name)}. ${L("A confirmation would be sent to","确认邮件将发送至")} ${esc(o.customer.email)}.</p>
+ <div class="testbanner" style="text-align:left">⚠ ${L("<b>Test order:</b> no real payment was charged.","<b>测试订单：</b>未发生真实扣款。")}
+ ${o.savedTo==="server"?L("Your order was saved to our order system.","订单已保存到我们的订单系统。"):L("Our order API is not reachable yet, so this test order was saved in your browser (localStorage) only.","订单接口暂未接通，此测试订单仅保存在你的浏览器（localStorage）中。")}</div>
+ <div style="text-align:left">${o.items.map(i=>`<div class="cartline"><div class="thumb" style="${visualStyle(PRODUCTS.find(p=>p.id===i.id))}">${GLYPH[i.id]}</div>
+  <div class="grow"><b>${esc(L(i.nameEn,i.nameZh))}</b><div style="color:var(--muted);font-size:.88rem">× ${i.qty}</div></div><b>${money(i.priceCents*i.qty)}</b></div>`).join("")}</div>
+ <div class="totals" style="text-align:left">
+  <div class="row"><span>${L("Subtotal","小计")}</span><span>${money(o.subtotalCents)}</span></div>
+  <div class="row"><span>${L("Shipping","运费")} (${o.shippingMethod})</span><span>${o.shippingCents===0?L("FREE","免邮"):money(o.shippingCents)}</span></div>
+  <div class="row grand"><span>${L("Total (test)","总计（测试）")}</span><span>${money(o.totalCents)}</span></div></div>
+ ${o.assessment?`<p style="color:var(--muted);margin-top:16px">✦ ${L("Energy report","能量报告")} ${o.assessment.reportNo} ${L("attached to this order.","已附在此订单上。")}</p>`:""}
+ <br><button class="btn" onclick="go('home')">${L("Continue Shopping","继续购物")}</button></div>`;
+}
+/* ============ Dispatch ============ */
+function render(){
+ chrome();
+ if(view==="home")renderHome();
+ else if(view==="detail")renderDetail();
+ else if(view==="cart")renderCart();
+ else if(view==="quiz")renderQuiz();
+ else if(view==="report")renderReport();
+ else if(view==="checkout")renderCheckout();
+ else if(view==="confirm")renderConfirm();
+}
+try{const saved=JSON.parse(localStorage.getItem("ll_report")||"null");if(saved&&saved.matches)report=saved}catch(e){}
+render();
+</script>
+</body>
+</html>
